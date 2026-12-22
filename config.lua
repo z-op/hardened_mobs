@@ -4,14 +4,14 @@ hardened_mobs = hardened_mobs or {}
 hardened_mobs.config = {
 	-- General settings
 	enabled = true,
-	global_multiplier = 2.0,
+	global_multiplier = 1.0,
 	min_multiplier = 0.5,
 	max_multiplier = 20.0,
 
 	-- Depth scaling (Y coordinate)
 	depth_enabled = true,
 	depth_start = 0, -- Start scaling below this Y level
-	depth_multiplier = 0.005, -- Multiplier per node below start (0.5%)
+	depth_multiplier = 0.0025, -- Multiplier per node below start (0.5%)
 
 	-- Distance scaling (from world origin)
 	distance_enabled = false,
